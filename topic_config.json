@@ -1,0 +1,19 @@
+{
+  "code": "G01",
+  "title": "具身智能领域数据管线算子和模型训推的性能优化",
+  "direction": "格造社合作专区",
+  "required_packages": [
+    "torch",
+    "cv2"
+  ],
+  "required_commands": [
+    "ffmpeg",
+    "git"
+  ],
+  "required_paths": [
+    "data/robot_videos"
+  ],
+  "hardware_notes": [
+    "机器人数据与算力支持见专区安排；本机仅能做小样本管线冒烟"
+  ]
+}
