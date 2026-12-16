@@ -10,6 +10,7 @@
 
 - [x] 本仓已按课题建立，官网课题信息已核对（见文末来源）。
 - [x] 本地标准库环境探针和单元测试可跑，只报告缺件，不冒充完成。
+- [x] 合成帧四环节计时基线已跑（2026-12-16，见 `RESEARCH.md`「本轮实测」节）；合成帧非真实机器人视频。
 - [ ] 核心原型、真实数据、真实硬件验证均未开始，具体阻塞见下方和 `RESEARCH.md`。
 
 ## 快速开始
@@ -25,6 +26,9 @@ python3 src/env_probe.py
 
 # 把探针报告存盘
 python3 src/env_probe.py --output results/env_probe.json
+
+# 管线逐环节计时基准（合成帧，需 numpy+cv2；默认 3 条轨迹 x 100 帧）
+python3 scripts/run_demo.py   # 结果写 results/demo.json，逐环节输出占比与第一瓶颈
 ```
 
 ## 课题要点（官网摘要）

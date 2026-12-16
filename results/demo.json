@@ -1,0 +1,134 @@
+{
+  "synthetic": true,
+  "note": "合成帧（确定性种子生成的渐变+移动色块+噪声小帧）与合成时间戳/本体状态，非真实机器人视频/真实轨迹；数字仅为本机管线计时基线。",
+  "config": {
+    "n_traj": 3,
+    "frames_per_traj": 100,
+    "seed": 0,
+    "frame_size": 64,
+    "stride": 2,
+    "target_size": 32,
+    "fps": 30.0,
+    "reps": 5,
+    "write_mode": "png",
+    "dropped_proprio_indices": []
+  },
+  "stages": {
+    "extract": {
+      "median_s": 5.959100235486403e-05,
+      "peak_mem_mb_tracemalloc": 0.589569091796875,
+      "peak_mem_mb_rusage_delta": 0.0,
+      "share_pct": 0.3220020438789412
+    },
+    "align": {
+      "median_s": 0.0005729990007239394,
+      "peak_mem_mb_tracemalloc": 0.0061588287353515625,
+      "peak_mem_mb_rusage_delta": 0.0,
+      "share_pct": 3.0962199339249623
+    },
+    "preprocess": {
+      "median_s": 0.00297027899796376,
+      "peak_mem_mb_tracemalloc": 0.24793243408203125,
+      "peak_mem_mb_rusage_delta": 0.0,
+      "share_pct": 16.050005377312743,
+      "substeps_median_s": {
+        "resize": 0.0007835040232748725,
+        "grayscale": 0.0005178320207051001,
+        "gaussian": 0.0014604969983338378
+      }
+    },
+    "write": {
+      "median_s": 0.014903536000929307,
+      "peak_mem_mb_tracemalloc": 0.13132572174072266,
+      "peak_mem_mb_rusage_delta": 0.0,
+      "share_pct": 80.53177264488335,
+      "bytes_total_median": 99309
+    }
+  },
+  "total_median_s_per_traj": 0.01850640500197187,
+  "throughput": {
+    "trajectories_per_min": 3242.120768112821,
+    "input_frames_per_s": 5403.534613521369,
+    "extracted_frames_per_s": 2701.7673067606843
+  },
+  "bottleneck": "write",
+  "bottleneck_share_pct": 80.53177264488335,
+  "align_summary": {
+    "n_selected": 150,
+    "n_aligned": 150,
+    "n_missing": 0,
+    "success_rate": 1.0
+  },
+  "write_bytes_total_median": 99309,
+  "per_traj": [
+    {
+      "traj": 0,
+      "input_frames": 100,
+      "extracted_frames": 50,
+      "stages_median_s": {
+        "extract": 0.00021853699945495464,
+        "align": 0.0012430910028342623,
+        "preprocess": 0.009381997002492426,
+        "write": 0.029022173999692313
+      },
+      "align": {
+        "n_selected": 50,
+        "n_aligned": 50,
+        "n_missing": 0,
+        "success_rate": 1.0
+      },
+      "write_bytes_total": 99309,
+      "preprocess_substeps_s": {
+        "resize": 0.0007161890061979648,
+        "grayscale": 0.00047279000864364207,
+        "gaussian": 0.0014604969983338378
+      }
+    },
+    {
+      "traj": 1,
+      "input_frames": 100,
+      "extracted_frames": 50,
+      "stages_median_s": {
+        "extract": 3.308499799459241e-05,
+        "align": 0.0004913779994240031,
+        "preprocess": 0.0025409150002815295,
+        "write": 0.01478638699700241
+      },
+      "align": {
+        "n_selected": 50,
+        "n_aligned": 50,
+        "n_missing": 0,
+        "success_rate": 1.0
+      },
+      "write_bytes_total": 99195,
+      "preprocess_substeps_s": {
+        "resize": 0.0007835040232748725,
+        "grayscale": 0.0005178320207051001,
+        "gaussian": 0.0010682870051823556
+      }
+    },
+    {
+      "traj": 2,
+      "input_frames": 100,
+      "extracted_frames": 50,
+      "stages_median_s": {
+        "extract": 5.959100235486403e-05,
+        "align": 0.0005729990007239394,
+        "preprocess": 0.00297027899796376,
+        "write": 0.014903536000929307
+      },
+      "align": {
+        "n_selected": 50,
+        "n_aligned": 50,
+        "n_missing": 0,
+        "success_rate": 1.0
+      },
+      "write_bytes_total": 99341,
+      "preprocess_substeps_s": {
+        "resize": 0.0007972250059538055,
+        "grayscale": 0.0005183990178920794,
+        "gaussian": 0.0016178840232896619
+      }
+    }
+  ]
+}
